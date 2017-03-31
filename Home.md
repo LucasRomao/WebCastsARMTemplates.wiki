@@ -1,0 +1,1 @@
+Neste template é apresentado como criar uma Storage Account utilizando ARM Templates de uma forma simples e direta definindo todas opções de recursos de forma "Hard Code", sem o uso de "Parameters".
